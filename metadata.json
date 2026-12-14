@@ -1,0 +1,6 @@
+{
+  "name": "Lanterns — AI Tools Hall",
+  "description": "A cinematic 3D curved exhibition gallery showcasing curated AI tools and platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
